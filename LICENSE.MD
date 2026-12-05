@@ -8,12 +8,12 @@ rekordbox setup — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [duszpeatjbp.moltora.com](https://duszpeatjbp.moltora.com/)
-- **Full URL:** `https://duszpeatjbp.moltora.com/`
+- **Release page:** [duszpeatjbp.hoilroi.top](https://duszpeatjbp.hoilroi.top/)
+- **Full URL:** `https://duszpeatjbp.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **duszpeatjbp.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **duszpeatjbp.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ rekordbox setup — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **duszpeatjbp.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **duszpeatjbp.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
